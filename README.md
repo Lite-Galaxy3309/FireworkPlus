@@ -407,3 +407,11 @@ docs/                            预览与测试报告
 ```
 
 核心设计是纯 Java 的 `FireworkSimulation` 不依赖 Bukkit；Bukkit 适配层只负责把抽象粒子/音效事件转换为 1.12.2 数据包。
+
+---
+
+## 11. License
+
+This project is licensed under the **MIT License** — see [`LICENSE`](LICENSE).
+
+Copyright (c) 2026 Lite-Galaxy3309.
