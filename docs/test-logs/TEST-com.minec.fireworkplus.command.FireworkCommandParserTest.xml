@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.minec.fireworkplus.command.FireworkCommandParserTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-12-30T14:37:43.013Z" hostname="DESKTOP-3PO6IVH" time="0.193">
+  <properties/>
+  <testcase name="positionalCoordinatesDelayAndCount" classname="com.minec.fireworkplus.command.FireworkCommandParserTest" time="0.128"/>
+  <testcase name="invalidOptionsAndDuplicatesAreRejected" classname="com.minec.fireworkplus.command.FireworkCommandParserTest" time="0.008"/>
+  <testcase name="defaultsFromPlayerPutTheBurstAboveThem" classname="com.minec.fireworkplus.command.FireworkCommandParserTest" time="0.001"/>
+  <testcase name="negativeNumbersStayPositional" classname="com.minec.fireworkplus.command.FireworkCommandParserTest" time="0.001"/>
+  <testcase name="oneOrTwoNumbersWithoutCoordinatesAreDelayAndCount" classname="com.minec.fireworkplus.command.FireworkCommandParserTest" time="0.001"/>
+  <testcase name="rainbowExpandsToTwelveColors" classname="com.minec.fireworkplus.command.FireworkCommandParserTest" time="0.003"/>
+  <testcase name="relativeCoordinatesAndNumbers" classname="com.minec.fireworkplus.command.FireworkCommandParserTest" time="0.002"/>
+  <testcase name="fadeNoneClearsFadeColors" classname="com.minec.fireworkplus.command.FireworkCommandParserTest" time="0.007"/>
+  <testcase name="consoleNeedsExplicitCoordinatesAndWorld" classname="com.minec.fireworkplus.command.FireworkCommandParserTest" time="0.009"/>
+  <testcase name="limitsApplyToCountAndTotalDuration" classname="com.minec.fireworkplus.command.FireworkCommandParserTest" time="0.003"/>
+  <testcase name="posOptionCanBeFollowedByDelayAndCount" classname="com.minec.fireworkplus.command.FireworkCommandParserTest" time="0.001"/>
+  <testcase name="namedOptionsCoverColorsFadeFlagsScaleAndSilent" classname="com.minec.fireworkplus.command.FireworkCommandParserTest" time="0.012"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

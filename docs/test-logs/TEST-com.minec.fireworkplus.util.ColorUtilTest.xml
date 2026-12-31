@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.minec.fireworkplus.util.ColorUtilTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-30T14:37:43.501Z" hostname="DESKTOP-3PO6IVH" time="0.003">
+  <properties/>
+  <testcase name="chineseColorAliasesWork" classname="com.minec.fireworkplus.util.ColorUtilTest" time="0.001"/>
+  <testcase name="parsesNamedHexAndShortHex" classname="com.minec.fireworkplus.util.ColorUtilTest" time="0.0"/>
+  <testcase name="formatsUpperHex" classname="com.minec.fireworkplus.util.ColorUtilTest" time="0.001"/>
+  <testcase name="parsesPaletteAndExpandsRainbow" classname="com.minec.fireworkplus.util.ColorUtilTest" time="0.0"/>
+  <testcase name="rejectsUnknownColor" classname="com.minec.fireworkplus.util.ColorUtilTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

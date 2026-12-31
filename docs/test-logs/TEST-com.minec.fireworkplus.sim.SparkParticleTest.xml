@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.minec.fireworkplus.sim.SparkParticleTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-30T14:37:43.463Z" hostname="DESKTOP-3PO6IVH" time="0.006">
+  <properties/>
+  <testcase name="particleDiesAtLifetime" classname="com.minec.fireworkplus.sim.SparkParticleTest" time="0.001"/>
+  <testcase name="trailChildrenSpawnEveryOtherTickBeforeHalfLife" classname="com.minec.fireworkplus.sim.SparkParticleTest" time="0.0"/>
+  <testcase name="flickerHidesEveryOtherThird" classname="com.minec.fireworkplus.sim.SparkParticleTest" time="0.001"/>
+  <testcase name="fadeInterpolatesByTwentyPercentPerTickAfterHalfLife" classname="com.minec.fireworkplus.sim.SparkParticleTest" time="0.001"/>
+  <testcase name="firstTickMatches1201Physics" classname="com.minec.fireworkplus.sim.SparkParticleTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

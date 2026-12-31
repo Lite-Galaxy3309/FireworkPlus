@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.minec.fireworkplus.sim.ShapeSamplerTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-30T14:37:43.415Z" hostname="DESKTOP-3PO6IVH" time="0.014">
+  <properties/>
+  <testcase name="burstShapeUsesRocketVelocity" classname="com.minec.fireworkplus.sim.ShapeSamplerTest" time="0.0"/>
+  <testcase name="vanillaParticleCountsMatch1201" classname="com.minec.fireworkplus.sim.ShapeSamplerTest" time="0.002"/>
+  <testcase name="vanillaShapesRespectScale" classname="com.minec.fireworkplus.sim.ShapeSamplerTest" time="0.002"/>
+  <testcase name="tiltRotatesTheRingPlane" classname="com.minec.fireworkplus.sim.ShapeSamplerTest" time="0.0"/>
+  <testcase name="customVectorsAreScaledAndOrdered" classname="com.minec.fireworkplus.sim.ShapeSamplerTest" time="0.001"/>
+  <testcase name="snowflakeHasOffsetBranches" classname="com.minec.fireworkplus.sim.ShapeSamplerTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

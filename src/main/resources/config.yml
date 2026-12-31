@@ -1,0 +1,109 @@
+# FireworkPlus 配置文件
+#
+# 坐标参数始终表示“爆炸中心”。每次发射都是一颗粒子弹头：
+# 等待倒计时后，弹头从目标下方按 1.20.1 物理升空，到达坐标后再爆炸。
+# 不使用真实的火箭实体；倒计时为 0 时立刻开始升空，不会跳过升空阶段。
+#
+# /firework 的参数：
+#   /firework <类型> [x y z] [倒计时] [次数] [选项]
+# 位置参数的规则：
+#   - 省略坐标：在你上方 default-target-height 格爆炸，默认等待 2 秒后发射
+#   - 给出 x y z：坐标即爆炸中心，默认等待 0 秒（立即升空）
+#   - 给出 1~2 个数字：它们分别是倒计时和次数（只在没有坐标时）
+#   - 5 个数字：x y z 倒计时 次数
+# 命名选项可消除所有歧义：--pos x y z --delay 2 --count 3
+
+settings:
+  # 省略坐标、以玩家为基准时的默认爆炸高度（格）
+  default-target-height: 18.0
+  # 省略坐标时的发射前等待（秒）
+  default-countdown: 2.0
+  # 明确给出坐标、但没有写倒计时时的等待（秒）
+  default-countdown-with-position: 0.0
+  default-count: 1
+  # 多次发射之间的间隔（秒）
+  default-interval: 0.35
+  max-count: 32
+  max-countdown-seconds: 120.0
+  max-interval-seconds: 10.0
+  max-total-seconds: 300.0
+  max-layers: 24
+  max-active-particles: 20000
+  max-scheduled-fireworks: 96
+  # 粒子发送给多少格内的玩家；声效使用独立的听觉范围
+  particle-view-distance: 256.0
+  sound-view-distance: 320.0
+  rocket-enabled: true
+  # 弹头升空时间（tick）。默认 24 tick（约 1.2 秒）后到达目标坐标。
+  # 不会因为倒计时较短而跳过升空；将此值设为 0 才会关闭升空阶段。
+  rocket-flight-ticks: 24
+  # 是否发送白色闪光（用 CRIT 粒子近似 1.20.1 的 Flash）
+  flash-enabled: true
+  # config.yml 中自定义样式省略 colors 时使用的主色
+  default-colors: [red, gold, aqua, green, blue, light_purple]
+  # config.yml 中自定义样式省略 fade 时使用的淡出色；[] 表示不淡出
+  default-fade-colors: []
+
+# 自定义样式。内置样式在代码中提供；这里可以用相同 id 覆盖内置样式，
+# 也可以新增样式。每个样式由 1 个或多个爆炸层组成，层与层默认间隔 2 tick。
+styles:
+  aurora:
+    display-name: "&b极光"
+    description: "示例自定义样式：倾斜圆环 + 紫蓝螺旋，颜色可随意改"
+    aliases: [极光]
+    layers:
+      - shape: ring
+        count: 80
+        speed: 0.55
+        plane: xy
+        colors: ["#00FFD1", "#00C2FF", "#7A7CFF"]
+        fade: ["#FFFFFF"]
+        trail: true
+        flicker: true
+      - shape: spiral
+        count: 100
+        speed: 0.5
+        yaw: 35
+        colors: ["#B388FF", "#00E5FF", "#FFFFFF"]
+        fade: ["#FFFFFF"]
+        trail: true
+        flicker: true
+
+  # 下面是一个完全自定义点集的示例（取消注释即可使用）。
+  # 每个向量都是方向，实际速度 = 向量 * speed * scale * 随机抖动。
+  # custom_grid:
+  #   display-name: "&a自定义网格"
+  #   layers:
+  #     - shape: custom
+  #       speed: 0.55
+  #       jitter: 0.02
+  #       vectors:
+  #         - [0.0, 1.0, 0.0]
+  #         - [0.7, 0.7, 0.0]
+  #         - [1.0, 0.0, 0.0]
+  #         - [0.7, -0.7, 0.0]
+  #         - [0.0, -1.0, 0.0]
+  #         - [-0.7, -0.7, 0.0]
+  #         - [-1.0, 0.0, 0.0]
+  #         - [-0.7, 0.7, 0.0]
+  #       colors: ["#FF7AA2", "#FFD166", "#7FDBFF"]
+  #       fade: ["#FFFFFF"]
+  #       trail: true
+  #       flicker: true
+
+# 可用的 layer 字段（全部可选，除 shape 外）：
+#   shape: small_ball, large_ball, star, creeper, burst,
+#          ring, heart, star5, sphere, cube, spiral, snowflake, palm, custom
+#   colors, fade: 颜色名或 #RRGGBB；支持 rainbow；fade: [] 表示不淡出
+#   trail, flicker: true/false
+#   count: 过程形状的采样点数，1~500
+#   speed: 速度倍率 0.05~2.0（过程形状默认值见代码）
+#   scale: 额外倍率 0.05~4.0（对包含原版形状的所有层都生效）
+#   jitter: 径向抖动 0~1
+#   gravity: 重力 0~1（默认 0.1，与原版火花一致）
+#   lifetime: 基础寿命 8~400，实际寿命会再加 0~11 tick（默认 48）
+#   delay: 相对上一层的额外延迟 0~200 tick
+#   plane: xy / xz / yz（用于 ring、heart、star5、snowflake）
+#   yaw: 绕 Y 轴旋转角度（度）
+#   tilt: 绕 X 轴倾斜角度（度），可让环带从地面看呈椭圆
+#   vectors: 仅 shape=custom，格式 [[x,y,z], ...]，最多 2000 个

@@ -1,0 +1,19 @@
+# Gradle / build outputs
+.gradle/
+build/
+tools/preview/classes/
+tools/preview/out/
+
+# Release bundles are published as GitHub Release assets
+/dist/
+/FireworkPlus-*.zip
+/fireworkplus-*.jar
+
+# IDE / editor
+.idea/
+*.iml
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db

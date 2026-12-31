@@ -1,0 +1,331 @@
+{
+  "checks": [
+    {
+      "name": "help command responds",
+      "ok": true,
+      "detail": "FireworkPlus - Java 1.20.1 烟花效果移植 | /firework <类型> [x y z] [倒计时] [次数] [选项] | 类型: star、creeper、burst、heart、ring、globe... 或 star+creeper；random 随机 | 坐标: 省略时在你上方 18 格；也可写 x y z 或 ~ ~10 ~。坐标是爆炸中心。 | 倒计时: 发射前等待的秒数；随后单粒子升空，到达坐标后爆炸（0 为立刻升空）。 | 倒计时会以 ActionBar 广播给所有在线玩家；命令方块执行也会广播。 | 次数: 烟花发数；默认间隔 0.35 秒。 | 选项: --colors 红,金,#00FFD1 --fade 白|none --trail/--no-trail | --flicker/--no-flicker --scale 1.0 --interval 0.4 --world world | --pos x y z --silent （--silent 只静音，粒子照常） | 示例: /firework creeper ~ ~12 ~ 2 3 --trail | /firework heart 100 80 100 0 1 --colors 红,#FF7AA2 --fade 白 --flicker | /firework star+burst ~ ~18 ~ 3 2 --interval 0.5 | 其他: /firework list、/firework info <类型>、/firework reload、/firework stop"
+    },
+    {
+      "name": "list shows all styles",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "info shows creeper layer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "info reports unknown style",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "player default launch broadcasts countdown",
+      "ok": true,
+      "detail": "[\"烟花将在 2 秒后发射 | 苦力怕\",\"烟花将在 1 秒后发射 | 苦力怕\",\"烟花发射！ 苦力怕\"]"
+    },
+    {
+      "name": "player default launch announces liftoff",
+      "ok": true,
+      "detail": "[\"烟花将在 2 秒后发射 | 苦力怕\",\"烟花将在 1 秒后发射 | 苦力怕\",\"烟花发射！ 苦力怕\"]"
+    },
+    {
+      "name": "player default launch has redstone particles",
+      "ok": true,
+      "detail": "{\"3\":24,\"9\":1,\"30\":14198}"
+    },
+    {
+      "name": "player default launch has rocket sparks",
+      "ok": true,
+      "detail": "24"
+    },
+    {
+      "name": "player default launch plays launch and blast sounds",
+      "ok": true,
+      "detail": "{\"entity.firework.launch\":1,\"entity.firework.blast_far\":1}"
+    },
+    {
+      "name": "zero delay still has rocket sparks",
+      "ok": true,
+      "detail": "24"
+    },
+    {
+      "name": "zero delay still emits redstone",
+      "ok": true,
+      "detail": "3651"
+    },
+    {
+      "name": "zero delay announces immediate liftoff",
+      "ok": true,
+      "detail": "[\"烟花发射！ 爆裂\"]"
+    },
+    {
+      "name": "custom primary color reaches packet",
+      "ok": true,
+      "detail": "{\"1.00,0.33,0.33\":1954,\"1.00,0.33,0.47\":70,\"1.00,0.33,0.57\":70,\"1.00,0.33,0.66\":70,\"1.00,0.33,0.73\":70,\"1.00,0.33,0.78\":70,\"1.00,0.33,0.83\":70,\"1.00,0.33,0.86\":70,\"1.00,0.33,0.89\":70,\"1.00,0.33,0.91\":70,\"1.00,0.33,0.93\":70,\"1.00,0.33,0.94\":70,\"1.00,0.33,0.95\":70,\"1.00,0.33,0.96\":70,\"1.00,0.33,0.97\":70,\"1.00,0.33,0.98\":210,\"1.00,0.33,0.99\":280,\"1.00,0.33,1.00\":227}"
+    },
+    {
+      "name": "silent launch suppresses sounds",
+      "ok": true,
+      "detail": "{}"
+    },
+    {
+      "name": "silent launch keeps particles",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "two-second countdown shows 2 then 1 and liftoff",
+      "ok": true,
+      "detail": "[\"烟花将在 2 秒后发射 | 星形\",\"烟花将在 1 秒后发射 | 星形\",\"烟花发射！ 星形\"]"
+    },
+    {
+      "name": "countdown launch still has sparks",
+      "ok": true,
+      "detail": "24"
+    },
+    {
+      "name": "countdown launch has blast sound",
+      "ok": true,
+      "detail": "{\"entity.firework.launch\":1,\"entity.firework.blast_far\":1}"
+    },
+    {
+      "name": "composite style launches two rockets",
+      "ok": true,
+      "detail": "48"
+    },
+    {
+      "name": "composite style has particles",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "player cannot reload without admin",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "player cannot stop without admin",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "command block launches a firework",
+      "ok": true,
+      "detail": "{\"3\":24,\"9\":1,\"30\":14155}"
+    },
+    {
+      "name": "command block broadcasts countdown to players",
+      "ok": true,
+      "detail": "[\"烟花将在 2 秒后发射 | 苦力怕\",\"烟花将在 1 秒后发射 | 苦力怕\",\"烟花发射！ 苦力怕\"]"
+    },
+    {
+      "name": "console reload succeeds",
+      "ok": true,
+      "detail": "§a配置已重载，共 18 种样式；进行中的烟花已停止。\n"
+    },
+    {
+      "name": "stop cancels pending countdown firework",
+      "ok": true,
+      "detail": "§a已停止全部进行中的烟花。\n | {}"
+    },
+    {
+      "name": "no server error in commands",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "stats": [
+    {
+      "label": "player-default-creeper",
+      "particles": 14223,
+      "particleIds": {
+        "3": 24,
+        "9": 1,
+        "30": 14198
+      },
+      "redstone": 14198,
+      "sparks": 24,
+      "crits": 1,
+      "others": 0,
+      "sounds": {
+        "entity.firework.launch": 1,
+        "entity.firework.blast_far": 1
+      },
+      "rgbSamples": [
+        "0.18,1.00,0.42",
+        "0.00,0.78,0.33",
+        "0.73,1.00,0.40",
+        "0.33,1.00,0.33"
+      ],
+      "chats": [
+        "[烟花] 已安排 苦力怕 → world (977.5, 22, -586.5) | 等待 2 秒后发射 | 共 1 发"
+      ],
+      "actionbars": [
+        "烟花将在 2 秒后发射 | 苦力怕",
+        "烟花将在 1 秒后发射 | 苦力怕",
+        "烟花发射！ 苦力怕"
+      ]
+    },
+    {
+      "label": "custom-color-zero-delay",
+      "particles": 3676,
+      "particleIds": {
+        "3": 24,
+        "9": 1,
+        "30": 3651
+      },
+      "redstone": 3651,
+      "sparks": 24,
+      "crits": 1,
+      "others": 0,
+      "sounds": {
+        "entity.firework.launch": 1,
+        "entity.firework.blast_far": 1
+      },
+      "rgbSamples": [
+        "1.00,0.33,0.33",
+        "1.00,0.33,0.47",
+        "1.00,0.33,0.57",
+        "1.00,0.33,0.66",
+        "1.00,0.33,0.73",
+        "1.00,0.33,0.78",
+        "1.00,0.33,0.83",
+        "1.00,0.33,0.86",
+        "1.00,0.33,0.89",
+        "1.00,0.33,0.91",
+        "1.00,0.33,0.93",
+        "1.00,0.33,0.94"
+      ],
+      "chats": [
+        "[烟花] 已安排 爆裂 → world (977.5, 24, -586.5) | 等待 0 秒后发射 | 共 1 发"
+      ],
+      "actionbars": [
+        "烟花发射！ 爆裂"
+      ]
+    },
+    {
+      "label": "silent",
+      "particles": 5380,
+      "particleIds": {
+        "3": 24,
+        "9": 1,
+        "30": 5355
+      },
+      "redstone": 5355,
+      "sparks": 24,
+      "crits": 1,
+      "others": 0,
+      "sounds": {},
+      "rgbSamples": [
+        "1.00,0.33,1.00",
+        "1.00,0.82,0.29",
+        "1.00,1.00,1.00",
+        "1.00,0.91,0.66"
+      ],
+      "chats": [
+        "[烟花] 已安排 星形 → world (977.5, 24, -586.5) | 等待 0 秒后发射 | 共 1 发"
+      ],
+      "actionbars": [
+        "烟花发射！ 星形"
+      ]
+    },
+    {
+      "label": "countdown-two-seconds",
+      "particles": 6047,
+      "particleIds": {
+        "3": 24,
+        "9": 1,
+        "30": 6022
+      },
+      "redstone": 6022,
+      "sparks": 24,
+      "crits": 1,
+      "others": 0,
+      "sounds": {
+        "entity.firework.launch": 1,
+        "entity.firework.blast_far": 1
+      },
+      "rgbSamples": [
+        "1.00,0.82,0.29",
+        "1.00,1.00,1.00",
+        "1.00,0.91,0.66"
+      ],
+      "chats": [
+        "[烟花] 已安排 星形 → world (977.5, 24, -586.5) | 等待 2 秒后发射 | 共 1 发"
+      ],
+      "actionbars": [
+        "烟花将在 2 秒后发射 | 星形",
+        "烟花将在 1 秒后发射 | 星形",
+        "烟花发射！ 星形"
+      ]
+    },
+    {
+      "label": "composite-multi",
+      "particles": 20128,
+      "particleIds": {
+        "3": 48,
+        "9": 4,
+        "30": 20076
+      },
+      "redstone": 20076,
+      "sparks": 48,
+      "crits": 4,
+      "others": 0,
+      "sounds": {
+        "entity.firework.launch": 2,
+        "entity.firework.blast_far": 2,
+        "entity.firework.twinkle_far": 2
+      },
+      "rgbSamples": [
+        "1.00,0.82,0.29",
+        "1.00,0.91,0.66",
+        "1.00,1.00,1.00",
+        "1.00,0.85,0.24",
+        "0.49,0.99,0.42",
+        "0.54,0.49,1.00",
+        "1.00,0.30,0.30",
+        "1.00,0.55,0.26",
+        "1.00,0.49,0.90",
+        "0.30,0.82,1.00"
+      ],
+      "chats": [
+        "[烟花] 已安排 星形 + 爆裂 → world (977.5, 24, -586.5) | 等待 0 秒后发射 | 共 2 发 （每 0.5 秒一发）"
+      ],
+      "actionbars": [
+        "烟花发射！ 星形 + 爆裂"
+      ]
+    },
+    {
+      "label": "command-block",
+      "particles": 14180,
+      "particleIds": {
+        "3": 24,
+        "9": 1,
+        "30": 14282
+      },
+      "redstone": 14155,
+      "sparks": 24,
+      "crits": 1,
+      "others": 0,
+      "sounds": {
+        "entity.firework.blast_far": 1
+      },
+      "rgbSamples": [
+        "0.33,1.00,0.33",
+        "0.00,0.78,0.33",
+        "0.18,1.00,0.42",
+        "0.73,1.00,0.40"
+      ],
+      "chats": [],
+      "actionbars": [
+        "烟花将在 2 秒后发射 | 苦力怕",
+        "烟花将在 1 秒后发射 | 苦力怕",
+        "烟花发射！ 苦力怕"
+      ]
+    }
+  ],
+  "passed": 27,
+  "failed": 0
+}

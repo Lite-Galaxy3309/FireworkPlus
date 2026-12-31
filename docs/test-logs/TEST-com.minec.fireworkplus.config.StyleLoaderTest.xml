@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.minec.fireworkplus.config.StyleLoaderTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-30T14:37:43.214Z" hostname="DESKTOP-3PO6IVH" time="0.143">
+  <properties/>
+  <testcase name="settingsHonourConfiguredValues" classname="com.minec.fireworkplus.config.StyleLoaderTest" time="0.001"/>
+  <testcase name="invalidStyleIsSkippedWhileValidOneLoads" classname="com.minec.fireworkplus.config.StyleLoaderTest" time="0.102"/>
+  <testcase name="defaultConfigLoadsAuroraAndAllBuiltIns" classname="com.minec.fireworkplus.config.StyleLoaderTest" time="0.032"/>
+  <testcase name="configStyleCanOverrideBuiltIn" classname="com.minec.fireworkplus.config.StyleLoaderTest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

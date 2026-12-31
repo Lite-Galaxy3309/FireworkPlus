@@ -1,0 +1,27 @@
+name: FireworkPlus
+version: 0.2.0
+main: com.minec.fireworkplus.FireworkPlusPlugin
+description: Java Edition 1.20.1 firework effects for Paper/Spigot 1.12.2
+author: FireworkPlus
+website: https://localhost/
+# 不要写 api-version：该字段 1.13 才引入，1.12.2 不需要。
+
+commands:
+  firework:
+    description: Launch custom firework shells
+    usage: /<command> <type> [x y z] [countdown] [count] [options]
+    aliases:
+      - fw
+
+permissions:
+  fireworkplus.use:
+    description: Allows launching fireworks and reading the style list
+    default: true
+  fireworkplus.admin:
+    description: Allows /firework reload and /firework stop
+    default: op
+    children:
+      fireworkplus.use: true
+
+# [mc:commands]
+# [mc:permissions]

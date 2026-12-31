@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.minec.fireworkplus.style.StyleRegistryTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-30T14:37:43.480Z" hostname="DESKTOP-3PO6IVH" time="0.016">
+  <properties/>
+  <testcase name="randomResolvesToARegisteredStyle" classname="com.minec.fireworkplus.style.StyleRegistryTest" time="0.003"/>
+  <testcase name="unknownStyleIsRejected" classname="com.minec.fireworkplus.style.StyleRegistryTest" time="0.002"/>
+  <testcase name="compositeStyleIsFlattened" classname="com.minec.fireworkplus.style.StyleRegistryTest" time="0.001"/>
+  <testcase name="builtInsContainAllFiveVanillaShapes" classname="com.minec.fireworkplus.style.StyleRegistryTest" time="0.001"/>
+  <testcase name="overridesApplyToEveryLayer" classname="com.minec.fireworkplus.style.StyleRegistryTest" time="0.006"/>
+  <testcase name="aliasesResolveIncludingChinese" classname="com.minec.fireworkplus.style.StyleRegistryTest" time="0.001"/>
+  <testcase name="compositeRejectsTooManyLayers" classname="com.minec.fireworkplus.style.StyleRegistryTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
